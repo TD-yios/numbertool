@@ -76,6 +76,11 @@
   "mainEntity": [
     {
       "@type": "Question",
+      "name": "姓名和手机号验证就是二要素核验吗？",
+      "acceptedAnswer": { "@type": "Answer", "text": "是同一件事的不同叫法：姓名和手机号验证、手机号姓名一致性核验、运营商二要素核验，指的都是把姓名与手机号提交运营商授权网关比对。号通查只做提交前免费格式预检，格式通过不等于一致，一致性结论须由授权网关返回。" }
+    },
+    {
+      "@type": "Question",
       "name": "号码二要素验证能查出机主姓名吗？",
       "acceptedAnswer": {
         "@type": "Answer",
@@ -342,6 +347,10 @@ var _hmt = _hmt || [];
       <p>关于<strong>号通查</strong>二要素预检与核验边界的高频疑问，逐条直接回答。</p>
     </div>
     <div class="grid grid-2">
+      <div class="card card-flat">
+        <h3 class="card-title">姓名和手机号验证就是二要素核验吗？</h3>
+        <p class="small muted mb0">是同一件事的不同叫法：姓名和手机号验证、手机号姓名一致性核验、运营商二要素核验，指的都是把姓名与手机号提交运营商授权网关比对。<strong>号通查</strong>只做提交前免费格式预检（号段、虚商、格式自查），格式通过不等于一致，一致性结论须由授权网关返回。</p>
+      </div>
       <div class="card card-flat">
         <h3 class="card-title">号码二要素验证能查出机主姓名吗？</h3>
         <p class="small muted mb0">不能。输出只有一致 / 不一致 / 查无记录三种结论，任何正规接口都不会回传机主姓名。凡声称「输入手机号查出机主是谁」的服务，都不在运营商授权核验的合规链路里。</p>
